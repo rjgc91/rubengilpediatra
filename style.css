@@ -250,15 +250,35 @@ a:hover {
 }
 
 .hero-image {
+  position: relative;
   width: 100%;
+  max-width: 460px;
+  margin: 0 auto;
 }
 
-.hero-image img {
+.hero-photo {
+  display: block;
   width: 100%;
   height: auto;
   border-radius: 8px;
 }
 
+.hero-logo {
+  position: absolute;
+  width: 200px;
+  height: auto;
+  right: -25px;
+  bottom: -35px;
+  z-index: 2;
+}
+
+@media (max-width: 700px) {
+  .hero-logo {
+    width: 135px;
+    right: -5px;
+    bottom: -25px;
+  }
+}
 
 /* Móvil */
 
@@ -658,4 +678,26 @@ footer p {
 
 .article-references p {
   margin-bottom: 12px;
+}
+/* LOGO DIGESTIVO SUPERPUESTO */
+
+.hero-image {
+  position: relative;
+}
+
+.hero-logo {
+  position: absolute;
+  width: 200px;
+  height: auto;
+  right: -25px;
+  bottom: -35px;
+  z-index: 2;
+}
+
+@media (max-width: 700px) {
+  .hero-logo {
+    width: 135px;
+    right: -5px;
+    bottom: -25px;
+  }
 }
