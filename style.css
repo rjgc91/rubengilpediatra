@@ -701,3 +701,28 @@ footer p {
     bottom: -25px;
   }
 }
+.hero-logo {
+  position: absolute;
+  width: 155px;
+  height: 155px;
+  right: -15px;
+  bottom: -25px;
+  z-index: 2;
+
+  object-fit: contain;
+  padding: 10px;
+  background: #ffffff;
+  border: 2px solid #d5e5df;
+  border-radius: 50%;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+@media (max-width: 700px) {
+  .hero-logo {
+    width: 110px;
+    height: 110px;
+    right: 0;
+    bottom: -15px;
+    padding: 7px;
+  }
+}
