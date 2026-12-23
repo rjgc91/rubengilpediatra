@@ -703,10 +703,16 @@ footer p {
 
 @media (max-width: 700px) {
   .hero-logo {
-    width: 95px;
-    height: 112px;
-    right: 0;
-    bottom: -15px;
-    padding: 5px;
+  width: 125px;
+  height: 145px;
+  padding: 3px;
+  /* El resto se mantiene igual */
+}
+
+@media (max-width: 700px) {
+  .hero-logo {
+    width: 85px;
+    height: 98px;
+    padding: 3px;
   }
 }
