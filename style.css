@@ -697,21 +697,18 @@ footer p {
 }
 /* LOGO EN CABECERA */
 
-.site-header-content {
-  gap: 20px;
-}
-
 .site-header-logo {
   flex-shrink: 0;
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 75px;
-  height: 85px;
-  padding: 4px;
+  width: 105px;
+  height: 105px;
+  padding: 5px;
   background: #ffffff;
   border: 1px solid #d5e5df;
-  border-radius: 8px;
+  border-radius: 50%;
+  overflow: hidden;
 }
 
 .site-header-logo img {
@@ -724,13 +721,8 @@ footer p {
 /* MÓVIL */
 
 @media (max-width: 700px) {
-  .site-header-content {
-    flex-direction: column;
-    gap: 12px;
-  }
-
   .site-header-logo {
-    width: 65px;
-    height: 73px;
+    width: 90px;
+    height: 90px;
   }
 }
