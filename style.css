@@ -254,12 +254,15 @@ a:hover {
   width: 100%;
   max-width: 460px;
   margin: 0 auto;
+  justify-self: center;
 }
 
 .hero-photo {
   display: block;
   width: 100%;
+  max-width: 100%;
   height: auto;
+  margin: 0 auto;
   border-radius: 8px;
 }
 
@@ -292,10 +295,11 @@ a:hover {
     margin-right: auto;
   }
 
-  .hero-image {
-    max-width: 500px;
-    margin: 0 auto;
-  }
+  ..hero-image {
+  width: 100%;
+  max-width: 460px;
+  justify-self: center;
+}
 
 }
 
