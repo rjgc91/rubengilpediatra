@@ -726,3 +726,28 @@ footer p {
     height: 200px;
   }
 }
+@media (max-width: 700px) {
+
+  .site-header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .site-header-brand {
+    width: 100%;
+    text-align: center;
+  }
+
+  .site-header-logo {
+    width: 120px;
+    height: 120px;
+    flex-shrink: 0;
+  }
+
+  .site-nav {
+    width: 100%;
+  }
+}
